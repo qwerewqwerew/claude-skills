@@ -9,7 +9,7 @@
 ```
 /plugin marketplace add qwerewqwerew/claude-skills
 /plugin install ppt-kit@claude-skills
-/plugin install hands-on-manual@claude-skills
+/plugin install manual@claude-skills
 /plugin install session-to-prompt@claude-skills
 /plugin install flow-prompt@claude-skills
 ```
@@ -34,7 +34,7 @@ pip install python-pptx Pillow
 
 Node 의존성은 `extract-token`이 처음 실행될 때 자동으로 설치합니다(`npm ci`). Node 18 이상이 필요합니다.
 
-### `hands-on-manual`
+### `manual`
 
 강사 없이 혼자 따라 하는 실습 매뉴얼을 작성하는 스킬입니다. 별도 런타임 의존성이 없습니다.
 

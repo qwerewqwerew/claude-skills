@@ -1,4 +1,4 @@
-# hands-on-manual
+# manual
 
 학습자가 강사 없이 혼자 읽고 따라 할 수 있는 자기완결형 한국어 실습 매뉴얼을 쓰는 플러그인입니다. 전체 작업 흐름을 먼저 세운 뒤 막히기 쉬운 자리를 클릭·키 입력·파일 저장 같은 손동작 단위로 쪼개고, URL·메뉴 경로·명령어·수치를 그대로 적습니다. 문체는 합니다체 글말로 통일하고, 새 개념은 정의 → 원인·동작 → 비유 순서로 설명합니다.
 
@@ -6,7 +6,7 @@
 
 "실습 매뉴얼 써줘", "혼자 따라 하는 튜토리얼", "손동작 단위 매뉴얼" 같은 요청이나, 차시와 도구·주제만 줘도 발동합니다. 기존 매뉴얼을 읽기 쉽게 고쳐 달라는 요청에도 씁니다.
 
-기본 산출물은 마크다운 한 벌입니다. 워드프레스·노션 같은 특정 사이트의 블록 문법에 맞춘 업로드본까지 받으려면 발행 프로필을 하나 만들어 `~/.claude/manual-profiles/<사이트>.md`에 둡니다. 작성 서식은 `skills/hands-on-manual/references/publish-profile-template.md`에 있습니다. 프로필이 없으면 마크다운만 냅니다.
+기본 산출물은 마크다운 한 벌입니다. 워드프레스·노션 같은 특정 사이트의 블록 문법에 맞춘 업로드본까지 받으려면 발행 프로필을 하나 만들어 `~/.claude/manual-profiles/<사이트>.md`에 둡니다. 작성 서식은 `skills/manual/references/publish-profile-template.md`에 있습니다. 프로필이 없으면 마크다운만 냅니다.
 
 ## 실행하는 것과 내보내는 것
 
@@ -17,7 +17,7 @@
 Claude Code 2.1.275 이상에서 다음 한 줄로 설치합니다.
 
 ```
-/plugin install hands-on-manual --marketplace qwerewqwerew/claude-skills
+/plugin install manual --marketplace qwerewqwerew/claude-skills
 ```
 
 ## 라이선스
