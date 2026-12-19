@@ -20,6 +20,14 @@ Figma 디자인을 한국어 PPT 템플릿으로 옮기는 플러그인입니다
 - 슬라이드 화면 생성은 Google Stitch에서 합니다. 사용자의 Claude 환경에 Stitch MCP 도구가 연결돼 있으면 그 도구로 원고와 디자인 지시를 Stitch에 보냅니다. 연결돼 있지 않으면 Stitch에 붙여 넣을 프롬프트만 만들어 주고, 사용자가 직접 Stitch에서 생성해 내보냅니다.
 - 이 플러그인은 위 외에 데이터를 외부로 보내지 않고, Claude 권한 설정을 바꾸지 않습니다.
 
+## 설치
+
+Claude Code 2.1.275 이상에서 다음 한 줄로 설치합니다.
+
+```
+/plugin install ppt-kit --marketplace qwerewqwerew/claude-skills
+```
+
 ## 라이선스
 
 MIT

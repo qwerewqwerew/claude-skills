@@ -108,3 +108,11 @@ Google은 2026년 5월 19일 Gemini CLI를 Antigravity CLI로 전환한다고 �
 3. 도구가 스킬 목록을 보여주는 명령을 제공하면, 배치 후 flow-prompt가 실제로 잡히는지 먼저 확인하고 쓴다.
 
 Claude에서 쓸 때는 이 절이 필요 없다. 스킬 폴더가 이미 등록돼 있으면 "Flow 프롬프트 만들어줘" 같은 요청만으로 발동한다.
+
+## 설치
+
+Claude Code 2.1.275 이상에서 다음 한 줄로 설치합니다.
+
+```
+/plugin install flow-prompt --marketplace qwerewqwerew/claude-skills
+```
