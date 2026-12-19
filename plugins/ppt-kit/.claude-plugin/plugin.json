@@ -1,0 +1,18 @@
+{
+  "name": "ppt-kit",
+  "version": "1.0.0",
+  "description": "Figma 로컬 사본(.fig/.deck)에서 디자인 토큰을 추출하고, 그 토큰으로 Google Stitch를 거쳐 한국어 PPT 템플릿(16:9 / 5:4)을 조립한다. extract-token → stitch-ppt / stitch-ppt-54 세 스킬이 한 파이프라인으로 물린다.",
+  "author": {
+    "name": "qwerewqwerew"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/qwerewqwerew/claude-skills/tree/main/plugins/ppt-kit",
+  "repository": "https://github.com/qwerewqwerew/claude-skills",
+  "keywords": [
+    "figma",
+    "design-tokens",
+    "pptx",
+    "google-stitch",
+    "korean"
+  ]
+}

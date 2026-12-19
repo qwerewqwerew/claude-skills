@@ -1,0 +1,17 @@
+{
+  "name": "session-to-prompt",
+  "version": "1.0.0",
+  "description": "대화 세션 로그를 분석해, 다른 사람이 아무 AI 서비스에나 그대로 붙여넣을 수 있는 배포용 프롬프트를 .md 한 벌로 정리한다. 최초 지시·수정 지시·실패한 지시·합격 기준·매번 바뀐 값을 뽑아 여섯 블록 프롬프트로 압축하고, 도구 종속 표현을 걷어낸 뒤 사용 안내와 변수표를 붙인다.",
+  "author": {
+    "name": "qwerewqwerew"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/qwerewqwerew/claude-skills/tree/main/plugins/session-to-prompt",
+  "repository": "https://github.com/qwerewqwerew/claude-skills",
+  "keywords": [
+    "prompt",
+    "session-log",
+    "reusable-prompt",
+    "korean"
+  ]
+}
