@@ -14,6 +14,14 @@
 
 별도 런타임 의존성이 없습니다. 스크립트를 실행하지 않고, 데이터를 외부로 보내지 않으며, Claude 권한 설정을 바꾸지 않습니다. 결과 파일은 사용자의 작업 폴더에만 씁니다.
 
+## 설치
+
+Claude Code 2.1.275 이상에서 다음 한 줄로 설치합니다.
+
+```
+/plugin install session-to-prompt --marketplace qwerewqwerew/claude-skills
+```
+
 ## 라이선스
 
 MIT

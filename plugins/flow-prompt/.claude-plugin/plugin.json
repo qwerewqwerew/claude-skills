@@ -14,5 +14,8 @@
     "gemini-omni",
     "video-prompt",
     "korean"
-  ]
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://github.com/qwerewqwerew/claude-skills/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/qwerewqwerew/claude-skills/issues"
 }
