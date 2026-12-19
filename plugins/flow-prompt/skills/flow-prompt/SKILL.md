@@ -9,7 +9,7 @@ Google Flow는 Gemini Omni Flash 1.2와 Veo 3.1 Lite 영상 모델을 감싼 AI 
 
 **사양 확인일: 2026-12-19.** 이 날짜 기준 Flow 모델 도움말에 올라 있는 동영상 모델은 Omni Flash 1.2와 Veo 3.1 Lite 둘이고, 2026-12-18 확인 때와 같다. Veo 3.1 Fast·Veo 3.1 Quality·Omni Flash 1.1은 목록에 없으므로 권하지 않는다. 모든 사용자가 Omni Flash 모델에 접근할 수 있다.
 
-이번 확인(2026-12-19)에서는 아래 표의 Flow 도움말 9종을 다시 열어 컴퓨터 탭 기준으로 대조했다. 12-18 대비 바뀐 점은 이미지 모델 목록의 Nano Banana Pro(2026-12-22 폐지 예정), Flow Tools(Image Extract·SVG Editor), Agent로 영상 고치기 경로, 일본 크레딧 제한 문구이고, 영상 모델·길이·해상도·크레딧 수치는 같다. 같은 날 DeepMind Gemini Omni 프롬프트 가이드와 Vertex 동영상 모범사례 문서도 열어 대사 표기 차이를 반영했다. Android·iPhone 탭은 보지 않았다. Google 블로그 글 2건(Omni 1.2 Flash 발표, Flow Agent 개편)도 같은 날 확인했다. Cloud 프롬프트 가이드는 2026-12-10 확인분 그대로이고, Gemini API 릴리스 노트와 DeepMind 가이드는 그 이전 확인분이다. 모델·사양은 자주 바뀌므로 확인일이 오래됐으면 아래 출처에서 재확인하고, 답에 쓰는 수치는 그때 다시 대조한다.
+이번 확인(2026-12-19)에서는 아래 표의 Flow 도움말 9종을 다시 열어 컴퓨터 탭 기준으로 대조했다. 12-18 대비 바뀐 점은 이미지 모델 목록의 Nano Banana Pro(2026-12-22 폐지 예정), Flow Tools(Image Extract·SVG Editor), Agent로 영상 고치기 경로, 일본 크레딧 제한 문구이고, 영상 모델·길이·해상도·크레딧 수치는 같다. 같은 날 DeepMind Gemini Omni 프롬프트 가이드와 Vertex 동영상 모범사례 문서도 열어 대사 표기 차이를 반영했다. Android·iPhone 탭은 보지 않았다. Google 블로그 글 2건(Omni 1.2 Flash 발표, Flow Agent 개편)도 같은 날 확인했다. 이미지 프롬프트 작성 기준은 같은 날 Google의 Nano Banana 프롬프트 문서 4종으로 새로 확인해 「1단계 — 이미지 프롬프트」에 반영했다. Cloud 프롬프트 가이드는 2026-12-10 확인분 그대로이고, Gemini API 릴리스 노트와 DeepMind 가이드는 그 이전 확인분이다. 모델·사양은 자주 바뀌므로 확인일이 오래됐으면 아래 출처에서 재확인하고, 답에 쓰는 수치는 그때 다시 대조한다.
 
 ## 출처와 단정 원칙 (먼저 읽는다)
 
@@ -31,6 +31,10 @@ Google Flow는 Gemini Omni Flash 1.2와 Veo 3.1 Lite 영상 모델을 감싼 AI 
 | Gemini API 릴리스 노트 | ai.google.dev/gemini-api/docs/changelog | Veo 출시·해상도 이력 |
 | Cloud Veo 3.1 프롬프트 가이드 | cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1 | 5형식 |
 | DeepMind Veo 프롬프트 가이드 | deepmind.google/models/veo/prompt-guide | 프롬프트 요소 권장 |
+| Gemini 이미지 생성 모범 사례 | docs.cloud.google.com/gemini/platform/models/capabilities/gemini-image-generation-best-practices | 이미지 프롬프트 원칙(Nano Banana 3), 참조 라벨, 투명 배경, keep 조항 |
+| Nano Banana 3 개발자 가이드 (2026-12-09) | cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3 | Nano Banana 3 기능, 해상도, 투명 배경, 마스크 편집 |
+| Nano Banana 프롬프트 가이드 (2026-03-06) | cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana-2026 | 이미지 프롬프트 구성 순서, 카메라·조명 용어 (Nano Banana 2·Pro 대상) |
+| DeepMind 이미지 프롬프트 가이드 | deepmind.google/models/nano-banana/prompt-guide/ | 프롬프트 다섯 요소, 인물·사물 이름 붙이기, 글자 따옴표 |
 
 출처로 확인 못 한 내용은 "공식"이라 적지 않는다. 스킬이 임의로 정한 작업 규약과 Google 공식 사양을 섞어 단정하지 않는다. 5형식은 Cloud 가이드가 제시한 형식이고 Flow UI가 강제하는 입력 틀이 아니다. Google은 같은 주제로 여러 페이지에서 서로 다른 항목 분해를 내놓으므로, 5형식은 "이 스킬이 채택한 작업 기준"으로 다룬다.
 
@@ -261,17 +265,43 @@ Google은 같은 글에서 빠른 스포츠 동작, 복잡한 물리, 그리고 
 
 ### 1단계 — 이미지 프롬프트
 
-영상의 첫 프레임이 될 정지 이미지를 만든다. 5형식 중 움직임(Action, 카메라 무빙, 사운드)을 빼고 정지 화면에 필요한 항목만 영어 단락으로 적는다.
+출처: Gemini 이미지 생성 모범 사례(Google Cloud 문서, Nano Banana 3 대상), Nano Banana 3 개발자 가이드(Google Cloud 블로그, 2026-12-09), Nano Banana 프롬프트 가이드(Google Cloud 블로그, 2026-03-06, Nano Banana 2·Pro 대상), DeepMind 이미지 프롬프트 가이드. 확인일 2026-12-19. 아래 「공식 권장」은 이 문서들에 적힌 것만이고, Nano Banana 2·Pro 대상 가이드에서 온 항목은 그렇게 표시한다.
+
+**공식 권장**
+
+- 키워드 나열이 아니라 서술형 영어 단락으로 쓴다. Nano Banana 2·Pro 가이드는 키워드 목록만으로는 부족하다고 적고, 「주체 + 동작 + 장소·맥락 + 구도 + 스타일」 순서를 제시한다. DeepMind 가이드도 스타일·주체·배경·동작·구도 다섯 요소를 든다.
+- 카메라와 조명 단서를 앞에 둔다(Nano Banana 3 모범 사례). 렌즈(예: 85mm, wide-angle, macro), 앵글(eye-level, low-angle), 조명(soft window sidelight, golden hour backlighting), 필름·색감을 구체적인 이름으로 적는다.
+- 공간은 뒤에서 앞으로 쌓는다. 배경 → 중경 → 앞쪽 주체 순서로 묘사한다(Nano Banana 3 모범 사례).
+- 원하지 않는 것 대신 원하는 것을 쓴다. "no cars" 대신 "an empty street"처럼 긍정형으로 적는다(Nano Banana 3 모범 사례, Nano Banana 2·Pro 가이드).
+- 참조 이미지를 여러 장 걸면 각 이미지의 역할을 라벨로 밝힌다(예: "image 1"의 인물, "image 2"의 조명). 인물·사물마다 고유한 이름을 붙여 부르면 여러 장면에서 외형을 유지하기 쉽다(DeepMind 가이드). Nano Banana 3의 참조는 최대 14장이다(Flow 이미지 도움말, Nano Banana 3 모범 사례).
+- 이미지 안 글자는 따옴표 안에 그대로 적고, 글꼴과 색(HEX 코드)을 지정한다. 글자가 많으면 2K로 만든다(Nano Banana 3 모범 사례·개발자 가이드).
+- 만든 이미지를 고칠 때는 바꿀 것 하나를 짧은 명령문으로 적고, 그대로 둘 요소를 함께 명시한다(keep 조항, Nano Banana 3 모범 사례).
+- 투명 배경 이미지를 원할 때 프롬프트에 "white background"·"solid background"·"checkerboard"를 적지 않는다. 그 무늬나 색이 그대로 그려질 수 있다(Nano Banana 3 모범 사례). 다만 이 문서는 API 설정(background=TRANSPARENT)을 전제로 하고, Flow 화면에서 투명 배경으로 생성하는 설정은 확인하지 못했다. Flow에서는 이미지를 만든 뒤 배경 제거·투명 .png 추출로 떼어 낸다(Flow 이미지 도움말).
+- 화면비는 Flow 화면의 설정에서 고른다. 영상과 같은 화면비로 맞춘다.
+
+**이 스킬의 작업 기준 (Google 권장이 아님)**
+
+공식 문서에는 소재용 캐릭터 시트·턴어라운드(여러 각도 묶음)나 영상 첫 프레임 전용 지침이 없다. 그래서 아래는 이 스킬이 정한 기준이다.
+
+- 프레임 이미지(시작·종료): 영상 첫 장면 그대로를 적는다. 영상 프롬프트에서 시작할 동작 직전의 자세, 영상과 같은 카메라 위치·렌즈·조명을 쓴다. 종료 프레임은 시작 프레임과 같은 인물·배경·조명 문구를 그대로 두고 바뀌는 자세·위치만 고친다.
+- 소재 이미지(Ingredients): 한 장에 주체 하나만 둔다. 전신 또는 제품 전체가 보이는 정면 구도, 고르고 부드러운 조명으로 적고, 주체에 고유한 이름을 붙여 영상 프롬프트에서 같은 이름으로 부른다. 배경은 프롬프트에 색을 적어 깔지 말고, 만든 뒤 Flow의 배경 제거로 뗀다.
+- 외형 고정: 머리색·옷·소품처럼 여러 클립에 남아야 할 특징은 소재 이미지와 영상 프롬프트에 같은 단어로 적는다.
 
 ```
-A small white Maltese dog wearing a tiny white chef's hat, standing at a forest
-campsite beside a stone campfire at dusk. Warm campfire glow on the dog's face,
-soft blue dusk light. Cinematic 35mm film look, shallow depth of field. Plain
-composition, the dog centered.
+(프레임 이미지)
+Eye-level shot on a 35mm lens, shallow depth of field, warm campfire light from
+the right with soft blue dusk light behind. A pine forest fades into dusk in the
+background; a stone campfire with a small pot sits in the midground. In the
+foreground, a small white Maltese dog wearing a tiny white chef's hat sits beside
+the pot, looking down at it. Cinematic film look with gentle grain.
 ```
 
-- 캐릭터·오브젝트를 소재로 재사용할 거면 단색 또는 분리된 배경에 둔다. 배경이 깔끔해야 모델이 잘 합성한다.
-- 화면비는 영상과 동일하게 맞춘다.
+```
+(소재 이미지)
+Front-facing full-body studio photo of "Momo", a small white Maltese dog wearing
+a tiny white chef's hat with a red ribbon, sitting upright and looking at the
+camera. Soft, even studio lighting, 50mm lens, sharp focus on the fur texture.
+```
 
 ### 2단계 — 영상 프롬프트
 
