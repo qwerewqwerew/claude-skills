@@ -1,12 +1,12 @@
 {
-  "name": "hands-on-manual",
+  "name": "manual",
   "version": "1.0.0",
   "description": "학습자가 강사 없이 혼자 읽고 따라 할 수 있는 자기완결형 한국어 실습 매뉴얼을 작성한다. 전체 작업 흐름을 먼저 세운 뒤 막히는 자리를 손동작 단위로 쪼개며, 고정 문체 규칙을 따른다. 산출물은 마크다운이며, 발행 프로필을 두면 그 사이트의 블록 문법에 맞춘 업로드본까지 낸다.",
   "author": {
     "name": "qwerewqwerew"
   },
   "license": "MIT",
-  "homepage": "https://github.com/qwerewqwerew/claude-skills/tree/main/plugins/hands-on-manual",
+  "homepage": "https://github.com/qwerewqwerew/claude-skills/tree/main/plugins/manual",
   "repository": "https://github.com/qwerewqwerew/claude-skills",
   "keywords": [
     "manual",

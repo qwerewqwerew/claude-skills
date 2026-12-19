@@ -1,6 +1,6 @@
 # 개인정보처리방침 (Privacy Policy)
 
-시행일: 2026-12-19 · 적용 대상: 이 저장소의 플러그인 `flow-prompt`, `ppt-kit`, `hands-on-manual`, `session-to-prompt`
+시행일: 2026-12-19 · 적용 대상: 이 저장소의 플러그인 `flow-prompt`, `ppt-kit`, `manual`, `session-to-prompt`
 
 ## 요약
 
@@ -11,7 +11,7 @@
 | 플러그인 | 읽는 것 | 쓰는 것 | 외부로 보내는 것 |
 |---|---|---|---|
 | `flow-prompt` | 사용자가 대화에 준 장면 설명과 참조 이미지 | 없음(대화 안에서 프롬프트 문장만 만듦) | 없음 |
-| `hands-on-manual` | 사용자가 준 주제·자료, 사용자가 직접 만든 로컬 발행 프로필(`~/.claude/manual-profiles/`) | 사용자 작업 폴더의 매뉴얼 파일 | 없음 |
+| `manual` | 사용자가 준 주제·자료, 사용자가 직접 만든 로컬 발행 프로필(`~/.claude/manual-profiles/`) | 사용자 작업 폴더의 매뉴얼 파일 | 없음 |
 | `session-to-prompt` | 사용자가 고른 대화 로그 | 사용자 작업 폴더의 프롬프트 파일 | 없음 |
 | `ppt-kit` | 사용자가 준 Figma 로컬 사본(`.fig`/`.deck`), 원고, 이미지 | 사용자 작업 폴더의 토큰 JSON·PPTX | 아래 참고 |
 

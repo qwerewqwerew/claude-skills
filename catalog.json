@@ -13,8 +13,8 @@
       "path": "plugins/ppt-kit/skills/stitch-ppt-54",
       "status": "selected"
     },
-    "hands-on-manual": {
-      "path": "plugins/hands-on-manual/skills/hands-on-manual",
+    "manual": {
+      "path": "plugins/manual/skills/manual",
       "status": "selected"
     },
     "session-to-prompt": {
