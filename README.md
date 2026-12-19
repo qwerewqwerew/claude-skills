@@ -1,6 +1,6 @@
 # claude-skills
 
-한국어 실무용 [Claude Code](https://claude.com/claude-code) 스킬 모음입니다. 플러그인 3개로 배포합니다.
+한국어 실무용 [Claude Code](https://claude.com/claude-code) 스킬 모음입니다. 플러그인 4개로 배포합니다.
 
 ## 설치
 
@@ -11,6 +11,7 @@
 /plugin install ppt-kit@claude-skills
 /plugin install hands-on-manual@claude-skills
 /plugin install session-to-prompt@claude-skills
+/plugin install flow-prompt@claude-skills
 ```
 
 ## 플러그인
@@ -54,3 +55,7 @@ Node 의존성은 `extract-token`이 처음 실행될 때 자동으로 설치합
 ## 라이선스
 
 [MIT](LICENSE)
+
+### `flow-prompt`
+
+한국어 장면 묘사를 Google Flow(Gemini Omni Flash 1.2·Veo 3.1 Lite)에 넣는 Google 공식 5형식 영문 프롬프트로 바꾸는 스킬입니다. 아바타·인물 립싱크 대사, 음성 참조, 참조 이미지 분석, 샷 분할, 기존 영상 편집, Flow Agent 브리프를 다룹니다. 사양은 2026-12-19에 Flow 도움말과 Google 공식 가이드로 확인했고, 별도 런타임 의존성이 없습니다. 스킬은 프롬프트 문장만 만들며 외부로 데이터를 보내거나 코드를 실행하지 않습니다.

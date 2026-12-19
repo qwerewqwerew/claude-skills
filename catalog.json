@@ -24,6 +24,10 @@
     "hanbook": {
       "path": "skills/hanbook",
       "status": "candidate"
+    },
+    "flow-prompt": {
+      "path": "plugins/flow-prompt/skills/flow-prompt",
+      "status": "selected"
     }
   }
 }
