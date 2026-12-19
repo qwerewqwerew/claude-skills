@@ -199,13 +199,14 @@ Dialogue: The same warm voice says, "먼저 화면비부터 정해 볼게요."
 
 ## 8. 예시 6 — 이미지 생성 후 영상 생성 (2단계)
 
-**1단계 — 이미지 프롬프트 (Nano Banana 계열)**
+**1단계 — 이미지 프롬프트 (Nano Banana 3, 시작 프레임)**
 
 ```
-A small white Maltese dog wearing a tiny white chef's hat, standing at a forest
-campsite beside a stone campfire at dusk. Warm campfire glow on the dog's face,
-soft blue dusk light. Cinematic 35mm look, shallow depth of field. Plain
-composition, the dog centered on a clean background.
+Eye-level shot on a 35mm lens, shallow depth of field, warm campfire light from
+the right with soft blue dusk light behind. A pine forest fades into dusk in the
+background; a stone campfire with a small pot sits in the midground. In the
+foreground, a small white Maltese dog wearing a tiny white chef's hat sits beside
+the pot, looking down at it. Cinematic film look with gentle grain.
 ```
 
 **2단계 — 영상 프롬프트 (프레임 방식, 산문)**
