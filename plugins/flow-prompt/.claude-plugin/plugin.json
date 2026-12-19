@@ -1,0 +1,18 @@
+{
+  "name": "flow-prompt",
+  "version": "1.0.0",
+  "description": "한국어 장면 묘사를 Google Flow(Gemini Omni Flash 1.2·Veo 3.1 Lite)용 공식 5형식 영문 프롬프트로 바꾼다. 아바타·립싱크 대사, 음성 참조, 참조 이미지 분석, 샷 분할, 영상 편집, Flow Agent 브리프까지 다룬다. 사양 확인일 2026-12-19.",
+  "author": {
+    "name": "qwerewqwerew"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/qwerewqwerew/claude-skills/tree/main/plugins/flow-prompt",
+  "repository": "https://github.com/qwerewqwerew/claude-skills",
+  "keywords": [
+    "google-flow",
+    "veo",
+    "gemini-omni",
+    "video-prompt",
+    "korean"
+  ]
+}
